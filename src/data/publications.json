@@ -1,11 +1,42 @@
 [
     {
+        "id": 4,
+        "title": "Dr. Grasp-RL: Diverse and Robust Dexterous Grasping via Reinforcement Learning",
+        "authors": "Kunqi Xu, Xiaokang Sun, Xueyan Zou",
+        "venue": "arXiv preprint arXiv:2611.29610",
+        "year": "2026",
+        "image": "/publications/dr-grasp-rl.png",
+        "paperLink": "https://arxiv.org/pdf/2611.29610",
+        "projectLink": "https://xkq1qkx.github.io/Diverse-Manip-RL-web/",
+        "preview": {
+            "src": "/publications/previews/dr-grasp-rl-realworld.mp4",
+            "poster": "/publications/previews/dr-grasp-rl-realworld.jpg",
+            "label": "Dr. Grasp-RL: five real-world grasping demonstrations at 5× speed"
+        }
+    },
+    {
+        "id": 3,
+        "title": "AsymEEF: Bimanual Manipulation with Asymmetric End Effectors",
+        "authors": "Xiaokang Sun*, Ningyue Wang*, Kunqi Xu, Guangqi Jiang, Jianglong Ye, Yong Wu, Xueyan Zou",
+        "venue": "arXiv preprint arXiv:2611.20557",
+        "year": "2026",
+        "image": "/publications/asymeef.png",
+        "paperLink": "https://arxiv.org/pdf/2611.20557",
+        "projectLink": "https://asymeef.vercel.app/",
+        "preview": {
+            "src": "/publications/previews/asymeef.mp4",
+            "poster": "/publications/previews/asymeef.jpg",
+            "label": "AsymEEF: six real-world demonstrations at 4× speed"
+        }
+    },
+    {
         "id": 1,
         "title": "Attention-based HAPPO for Skill-Diverse Teams in Robot Soccer Games",
         "authors": "Hanzhong Zhong*, Xiaokang Sun*, Dongjie Zhu, Xiang Li",
         "venue": "Under Review",
         "year": "2026",
-        "image": "/GRF2.png"
+        "image": "/GRF2.png",
+        "thumbnail": "/publications/previews/attention.png"
     },
     {
         "id": 2,
@@ -15,6 +46,11 @@
         "year": "2025",
         "image": "/uniocc_pre.png",
         "paperLink": "https://arxiv.org/pdf/2503.24381?",
-        "codeLink": "https://uniocc.github.io/"
+        "codeLink": "https://uniocc.github.io/",
+        "preview": {
+            "src": "/publications/previews/uniocc.mp4",
+            "poster": "/publications/previews/uniocc.jpg",
+            "label": "UniOcc official occupancy visualization, cropped to the road scene"
+        }
     }
 ]

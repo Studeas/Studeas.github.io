@@ -8,4 +8,7 @@ export default defineConfig({
   // base: '/repo-name/',
   // 如果使用自定义域名或根路径，保持 base 为 '/' 或不设置
   base: '/',
+  build: {
+    rollupOptions: { input: { home: 'index.html', blogs: 'blogs/index.html' } },
+  },
 })

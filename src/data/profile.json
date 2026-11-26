@@ -7,15 +7,11 @@
     "googleScholar": "https://scholar.google.com/citations?user=2sWnAjQAAAAJ&hl=en",
     "location": "Atlanta, GA",
     "enBio": [
-        "--> *Looking for PhD opportunities starting from 2027.*",
-        "**Research Interests**: Robot Learning, Planning and Control. Especially interested in dextrous manipulation.",
         "👋 Hi, I'm currently a master student studying at Georgia Tech. Before coming to Atlanta, I earned a bachelor's degree from Tsinghua University in Beijing.",
         "",
-        
-        "For my undergraduate thesis, I worked under [Professor Xiang Li](https://sites.google.com/view/homepageoflixiang/home)'s supervision, focusing on multi-agent RL. In summer 2024, I visited [Professor Jiachen Li](https://jiachenli94.github.io/)'s lab at UC Riverside and participated in autonomous driving projects.",
+        "During my undergraduate studies, I worked with Professors Xiang Li, Yao Jiang, and Jianyu Chen at Tsinghua University, as well as Professor Jiachen Li at UC Riverside. I also interned at Booster Robotics in 2025, working on humanoid trajectory synthesis and RL-based locomotion.",
         "",
-        "Beyond academic experiences, I completed an internship at [Booster Robotics](https://www.booster.tech/) in 2025, where I worked on humanoid trajectory synthesis and RL-based locomotion.",
-        ""
+        "My research interests center on robot learning, dexterous manipulation, and contact-rich manipulation. I aim to develop learning methods that help robots understand the physical world and acquire a broad repertoire of dexterous skills. My goal is to enable agile, precise, and intelligent manipulation and interaction that generalize beyond controlled demonstrations to complex real-world settings."
     ],
     "avatar": "/back.jpg"
   }

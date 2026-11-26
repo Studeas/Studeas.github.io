@@ -1,0 +1,84 @@
+@import url("../typography.css");
+
+:root{color-scheme:light;--bg:#ffffff;--ink:#263746;--muted:#627380;--hair:#DEE8EE;--code:#F5F9FC;--accent:#0C79B7;--blue-gray:#54748B;--soft:#8FBADD;--clay:#C4837C}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-reading);font-size:16px;line-height:1.88;-webkit-font-smoothing:antialiased;letter-spacing:0}
+main{max-width:890px;margin:0 auto;padding:64px 42px 108px}
+h1,h2,h3,h4{font-family:inherit;scroll-margin-top:30px;letter-spacing:-.015em}
+h1{font-size:1.75rem;line-height:1.4;font-weight:600;margin:0 0 1.35rem}
+h2{font-size:1.25rem;line-height:1.5;margin:3.8rem 0 1.05rem;padding-bottom:.47em;border-bottom:1px solid var(--hair);font-weight:600}
+h3{font-size:1.0625rem;line-height:1.5;margin:2.5rem 0 .78rem;font-weight:600}
+h4{font-size:1rem;line-height:1.5;margin:2rem 0 .62rem;font-weight:500}
+p{margin:1em 0;line-break:strict}strong{font-weight:600}em{font-style:italic}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:.8px}a:hover{color:#075b8b}
+blockquote{margin:1.45em 0;border-left:3px solid var(--soft);padding:.18em 1.1em;color:var(--blue-gray)}blockquote p{margin:.55em 0}
+ul,ol{padding-left:1.52em;margin:1em 0}li{margin:.25em 0}
+table{display:block;overflow-x:auto;border-collapse:collapse;width:100%;font-size:.935rem;margin:1.42em 0;line-height:1.62}
+th,td{border-bottom:1px solid var(--hair);padding:10px 14px;text-align:left;vertical-align:top;min-width:95px}
+thead th{font-weight:500;background:#F7FAFC;border-top:1px solid var(--hair)}td:first-child{min-width:120px}
+pre,code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:.875em}
+code{padding:.12em .28em;background:var(--code);border-radius:3px}
+pre{overflow-x:auto;line-height:1.64;white-space:pre;background:var(--code);border:1px solid #E8F0F4;border-radius:4px;padding:18px 20px;margin:1.5em 0}
+pre code{background:none;padding:0;font-size:1em}
+/* All mathematics are pre-rendered to self-contained SVGs, with no external runtime. */
+figure{margin:2.0em -4% 1.0em;text-align:center}
+figure svg{width:100%;max-width:100%;height:auto;display:block;margin:auto}
+figure + p em{font-size:.88rem;color:var(--muted);font-style:normal;display:block;text-align:center;line-height:1.62}
+figure img{max-width:100%;height:auto}
+.pi0-figure{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--hair);border-radius:12px;margin:1.1em auto}
+img{max-width:100%;height:auto}img[alt^="图"]{display:block;margin:1.12em auto}
+a[id]{position:relative;top:-2px}
+main>ul:first-of-type{font-size:.94rem;line-height:1.7}
+@media(max-width:700px){body{font-size:15px;line-height:1.83}main{padding:36px 19px 75px}h1{font-size:1.5rem}h2{font-size:1.25rem;margin-top:3rem}h3{font-size:1.0625rem}th,td{padding:8px 10px}figure{margin:1.6em 0 .9em;overflow-x:auto;text-align:left}figure svg{min-width:650px;width:650px;max-width:none}figure + p em{text-align:left}.pi0-figure{min-width:0;width:100%}}
+@media print{main{max-width:none;padding:14px 24px}body{font-size:10.8pt}h2,h3,h4{break-after:avoid}pre,figure,mjx-container.MathJax.math-block{break-inside:avoid}a{text-decoration:none;color:inherit}}
+
+/* Shared with the homepage: IBM Plex Sans, following me.axell.top. */
+body{font-family:var(--font-reading);font-size:16px;font-weight:400;line-height:1.75}
+h1,h2,h3,h4{font-family:inherit;letter-spacing:0}
+strong,b{font-weight:600}
+pre,code{font-weight:400}
+/* Keep MathJax's own SVG baseline; inline formulas follow the text size. */
+mjx-container.MathJax{font-size:1em;font-weight:400;line-height:0;text-indent:0}
+mjx-container.MathJax.math-inline{display:inline-block;max-width:100%;margin:0 .06em;vertical-align:baseline}
+mjx-container.MathJax.math-inline svg{overflow:visible;max-width:100%;height:auto}
+mjx-container.MathJax.math-block{display:block;max-width:100%;overflow-x:auto;overflow-y:hidden;margin:1.5em 0;padding:.65em .2em;text-align:center;line-height:normal;-webkit-overflow-scrolling:touch}
+mjx-container.MathJax.math-block svg{display:inline-block;max-width:none;overflow:visible}
+@media(max-width:700px){body{font-size:15px}h1{font-size:1.5rem}mjx-container.MathJax.math-block{text-align:left;padding:.7em .15em}}
+
+figure>svg{border-radius:12px}
+
+.blog-meta{margin:-.4rem 0 2rem;color:var(--muted);font-size:.8125rem;line-height:1.5;font-variant-numeric:tabular-nums}
+
+/* Article navigation: a floating left column on desktop, a compact disclosure
+   above the article on narrow screens. The article stays usable without JS. */
+.has-blog-toc [data-inline-toc]{display:none}
+.blog-toc{position:sticky;top:0;z-index:10;align-self:start;background:var(--bg);border-bottom:1px solid var(--hair);padding:12px 19px}
+.blog-toc summary{cursor:pointer;color:var(--muted);font-size:14px;font-weight:500;line-height:24px}
+.blog-toc summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.blog-toc nav{max-height:min(60vh,480px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;margin-top:10px;padding:0 6px 0 0}
+.blog-toc ol{list-style:none;margin:0;padding:0}
+.blog-toc li{margin:0}
+.blog-toc a{display:block;border-left:2px solid transparent;padding:6px 10px;color:var(--muted);font-size:13px;line-height:1.5;text-decoration:none;overflow-wrap:anywhere}
+.blog-toc a:hover{color:var(--accent);background:var(--code)}
+.blog-toc a[aria-current="location"]{color:var(--accent);border-left-color:var(--accent);background:var(--code);font-weight:500}
+.blog-toc .toc-level-3 a{padding-left:22px}
+.blog-toc .toc-level-4 a{padding-left:34px;font-size:12px}
+.blog-toc mjx-container.MathJax{font-size:1em}
+@media(min-width:1100px){
+  body.has-blog-toc{display:grid;grid-template-columns:232px minmax(0,890px);column-gap:16px;justify-content:center;max-width:1200px;margin:0 auto;padding:0 24px}
+  .has-blog-toc main{width:100%;min-width:0;margin:0}
+  .blog-toc{top:32px;margin-top:64px;border:0;padding:0}
+  .blog-toc summary{list-style:none;cursor:default;padding:0 12px;font-size:12px;letter-spacing:.04em}
+  .blog-toc summary::-webkit-details-marker{display:none}
+  .blog-toc nav{max-height:calc(100vh - 116px);max-height:calc(100dvh - 116px)}
+}
+@media(max-width:1099px){
+  .has-blog-toc main{padding-top:32px}
+  .has-blog-toc h1,.has-blog-toc h2,.has-blog-toc h3,.has-blog-toc h4,.has-blog-toc a[id]{scroll-margin-top:64px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+  .blog-toc{display:none}
+  body.has-blog-toc{display:block;max-width:none;padding:0}
+}

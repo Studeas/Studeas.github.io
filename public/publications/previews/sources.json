@@ -1,0 +1,179 @@
+{
+  "verified_on": "2026-11-26",
+  "previews": [
+    {
+      "name": "uniocc",
+      "speed": 1,
+      "output": "uniocc.mp4",
+      "output_sha256": "60361f941f64516fe112d99a341f16b13a2fda77a39494c8ea48082176e96b73",
+      "encoding": {
+        "width": 640,
+        "height": 400,
+        "fps": 24,
+        "codec": "H.264",
+        "crf": 23,
+        "pixel_format": "yuv420p",
+        "audio": false,
+        "faststart": true
+      },
+      "clips": [
+        {
+          "file": "uniocc-original.mp4",
+          "url": "https://uniocc.github.io/video/TrackingDemo.mp4",
+          "source_sha256": "1cb7fd5748cf4b6e0e95977f64e72faf081f69adca69204d1a03546eea4a9183",
+          "crop": {
+            "x": 400,
+            "y": 380,
+            "width": 1120,
+            "height": 700
+          }
+        }
+      ],
+      "poster_time_seconds": 0.5,
+      "selection": "Official homepage background cropped to the occupied road region, removing the blank sky and outer margins.",
+      "duration_seconds": 17.291667,
+      "size_bytes": 4362525
+    },
+    {
+      "name": "dr-grasp-rl",
+      "speed": 5,
+      "selection": "Five complete physical robot demonstrations: cup, camera, duck, shovel, and UMI grip, in that order. Each portrait clip is cropped around the hand and object after autorotation.",
+      "output": "dr-grasp-rl-realworld.mp4",
+      "output_sha256": "2875da37df3280225a4401a21e4b170a62a407b61bda15fbae2e9a5e28e829a0",
+      "encoding": {
+        "width": 640,
+        "height": 400,
+        "fps": 24,
+        "codec": "H.264",
+        "crf": 20,
+        "pixel_format": "yuv420p",
+        "audio": false,
+        "faststart": true
+      },
+      "poster_time_seconds": 4,
+      "clips": [
+        {
+          "file": "dr-grasp-realworld.mp4",
+          "url": "https://xkq1qkx.github.io/Diverse-Manip-RL-web/media/realworld/cup/01/video.mp4",
+          "crop": {
+            "x": 0,
+            "y": 600,
+            "width": 720,
+            "height": 450
+          },
+          "source_sha256": "8c54c623066009991313049910a9b69cb0f3119bbdb4c98b22d382366e41a804"
+        },
+        {
+          "file": "dr-grasp-camera-01.mp4",
+          "url": "https://xkq1qkx.github.io/Diverse-Manip-RL-web/media/realworld/camera/01/video.mp4",
+          "crop": {
+            "x": 0,
+            "y": "420-120*clip((t-20)/6,0,1)",
+            "width": 540,
+            "height": 338,
+            "note": "The crop follows the final lift upward; t is original source time in seconds."
+          },
+          "source_sha256": "9ea98b703d1d05f3389cb669ada32f86e3c7ca65364b74bc63c752afbacc58df"
+        },
+        {
+          "file": "dr-grasp-duck-02.mp4",
+          "url": "https://xkq1qkx.github.io/Diverse-Manip-RL-web/media/realworld/duck/02/video.mp4",
+          "crop": {
+            "x": 0,
+            "y": "650-300*clip((t-30)/7,0,1)",
+            "width": 720,
+            "height": 450,
+            "note": "The crop follows the final lift upward; t is original source time in seconds."
+          },
+          "source_sha256": "6533548f1928b6c476245222eabb78990f1d918109c8a8054ba228fe8a2623e1"
+        },
+        {
+          "file": "dr-grasp-shovel-01.mp4",
+          "url": "https://xkq1qkx.github.io/Diverse-Manip-RL-web/media/realworld/shovel/01/video.mp4",
+          "crop": {
+            "x": 0,
+            "y": 600,
+            "width": 720,
+            "height": 450
+          },
+          "source_sha256": "abd4f82a0b42b0fff3908f84b5b2b8977ac33ad035ee889cd7bb48b0a899236f"
+        },
+        {
+          "file": "dr-grasp-umi-grip-02.mp4",
+          "url": "https://xkq1qkx.github.io/Diverse-Manip-RL-web/media/realworld/umi-grip/02/video.mp4",
+          "crop": {
+            "x": 0,
+            "y": "600-240*clip((t-22)/6,0,1)",
+            "width": 720,
+            "height": 450,
+            "note": "The crop follows the final lift upward; t is original source time in seconds."
+          },
+          "source_sha256": "ba7b137e467306c6fe070a5992f61ed7f76b2506fcfa4ebd09971cbb22ca831b"
+        }
+      ],
+      "duration_seconds": 37.0,
+      "size_bytes": 4387173
+    },
+    {
+      "name": "asymeef",
+      "speed": 4,
+      "selection": "All six Real-world Demonstrations, complete clips concatenated in the official order.",
+      "output": "asymeef.mp4",
+      "output_sha256": "7d409bed5d5913ae0ae07c602e35071dca65dc0670fc61d74dc9542f7ea4cf21",
+      "encoding": {
+        "width": 640,
+        "height": 360,
+        "fps": 24,
+        "codec": "H.264",
+        "crf": 20,
+        "pixel_format": "yuv420p",
+        "audio": false,
+        "faststart": true
+      },
+      "clips": [
+        {
+          "file": "toy-sorting-18dd7b037b.mp4",
+          "url": "https://asymeef.vercel.app/assets/videos/toy-sorting-18dd7b037b.mp4",
+          "source_sha256": "18dd7b037b93c293406c7d79e4d3e703bcc06fc722a1d33bcf2bdb18aed0a9a3"
+        },
+        {
+          "file": "handover-72ca1cbb77.mp4",
+          "url": "https://asymeef.vercel.app/assets/videos/handover-72ca1cbb77.mp4",
+          "source_sha256": "72ca1cbb771eb8018c6afb9f5d8ec57b027abc30e6da508bf75da53425df29b4"
+        },
+        {
+          "file": "motherboard-e853473bd0.mp4",
+          "url": "https://asymeef.vercel.app/assets/videos/motherboard-e853473bd0.mp4",
+          "source_sha256": "e853473bd0d33c18cc1fc27f366b6eb43a779d8c7de399c19cc5cb4eb4c45a06"
+        },
+        {
+          "file": "cpu-installation-b7cb0d2f75.mp4",
+          "url": "https://asymeef.vercel.app/assets/videos/cpu-installation-b7cb0d2f75.mp4",
+          "source_sha256": "b7cb0d2f752fb8177b0243d1ead8bb62450aa2e1a62690e54c36756e5becc111"
+        },
+        {
+          "file": "screwdriver-c2f6b44dbe.mp4",
+          "url": "https://asymeef.vercel.app/assets/videos/screwdriver-c2f6b44dbe.mp4",
+          "source_sha256": "c2f6b44dbe829a2e29f8a608f3834b0d9078aba099a7dcde6dc7c743dbc08cf9"
+        },
+        {
+          "file": "laptop-mouse-c569580c85.mp4",
+          "url": "https://asymeef.vercel.app/assets/videos/laptop-mouse-c569580c85.mp4",
+          "source_sha256": "c569580c85565fb64b7941a39ef571021d0d7ac85df3d5798fb528627e0bbb92"
+        }
+      ],
+      "poster_time_seconds": 0.5
+    }
+  ],
+  "static_thumbnail": {
+    "source": "/GRF2.png",
+    "output": "attention.png",
+    "crop": {
+      "x": 19,
+      "y": 25,
+      "width": 720,
+      "height": 460
+    },
+    "note": "Outer white margins removed; original figure preserved."
+  }
+}

@@ -1,9 +1,18 @@
 [
-    {
-      "id": 101,
-      "title": "Gaussian Mixture Models (GMM) & Expectation–Maximization (EM)",
-      "date": "Oct 01, 2025",
-      "summary": "This note combines the CS 7641 course slides with complementary materials, reinforcing the understanding of **GMM** and the **EM algorithms**.",
-      "content": "---"
-    }
-  ]
+  {
+    "id": 102,
+    "title": "Flow Matching in Robot Learning",
+    "writtenAt": "2026-11-26",
+    "summary": "从条件动作分布、速度场与 CFM 训练，到 ODE 采样和 π₀ 的 Action Expert，梳理 Flow Matching 在机器人学习中的原理与实现。",
+    "url": "/blogs/flow-matching-robot-learning/",
+    "markdownUrl": "/blogs/flow-matching-robot-learning/flow_matching_robot_learning.md"
+  },
+  {
+    "id": 101,
+    "title": "Gaussian Mixture Models (GMM) & Expectation–Maximization (EM)",
+    "writtenAt": "2025-10-01",
+    "summary": "This note combines the CS 7641 course slides with complementary materials, reinforcing the understanding of **GMM** and the **EM algorithms**.",
+    "url": "/blogs/gmm-em/",
+    "markdownUrl": "/blogs/gmm-em/gmm-em.md"
+  }
+]
