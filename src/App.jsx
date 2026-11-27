@@ -38,7 +38,7 @@ const profile = {
     ? profileData.bio.join('\n\n') 
     : profileData.bio
 };
-const publications = publicationsData;
+const publications = publicationsData.filter((publication) => !publication.hidden);
 const projects = projectsData;
 const education = educationData;
 const industry = industryData;
