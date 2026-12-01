@@ -60,7 +60,8 @@
         "year": "2025",
         "image": "/uniocc_pre.png",
         "paperLink": "https://arxiv.org/pdf/2503.24381?",
-        "codeLink": "https://uniocc.github.io/",
+        "projectLink": "https://uniocc.github.io/",
+        "codeLink": "https://github.com/tasl-lab/uniocc",
         "preview": {
             "src": "/publications/previews/uniocc.mp4",
             "poster": "/publications/previews/uniocc.jpg",
