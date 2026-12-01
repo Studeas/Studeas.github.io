@@ -1,6 +1,6 @@
 # Publication sources
 
-Dr. Grasp-RL is temporarily hidden from the homepage via `"hidden": true` in `src/data/publications.json`. Its metadata and media are retained; remove that flag or set it to `false` to restore the entry.
+Dr. Grasp-RL is displayed on the homepage. To temporarily hide a publication while retaining its metadata and media, set `"hidden": true` in `src/data/publications.json`; remove that flag or set it to `false` to restore the entry.
 
 The two arXiv entries added on 2026-11-26 use the titles, author order, year and project links from the papers. Both are labelled arXiv preprints; no conference acceptance is implied.
 
