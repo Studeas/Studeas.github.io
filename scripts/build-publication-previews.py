@@ -1,4 +1,4 @@
-"""Build cropped, accelerated previews from the recorded official source clips."""
+"""Build cropped, accelerated previews from the recorded source clips."""
 
 import argparse
 import hashlib
@@ -36,6 +36,14 @@ for item in manifest['previews']:
         segments = []
         for index, clip in enumerate(item['clips']):
             source = source_dir / clip['file']
+            input_options = []
+            if 'start_seconds' in clip:
+                input_options.extend(['-ss', clip['start_seconds']])
+            if 'end_seconds' in clip:
+                duration = clip['end_seconds'] - clip.get('start_seconds', 0)
+                if duration <= 0:
+                    raise ValueError(f'Invalid time range for {source.name}')
+                input_options.extend(['-t', duration])
             filters = []
             if crop := clip.get('crop'):
                 filters.append(f"crop={crop['width']}:{crop['height']}:{crop['x']}:'{crop['y']}'")
@@ -46,7 +54,7 @@ for item in manifest['previews']:
                 'setsar=1',
             ])
             segment = directory / f'{index}.mp4'
-            run('-i', source, '-vf', ','.join(filters), '-an', '-c:v', 'libx264',
+            run(*input_options, '-i', source, '-vf', ','.join(filters), '-an', '-c:v', 'libx264',
                 '-preset', 'slow', '-crf', encoding['crf'], '-pix_fmt', 'yuv420p', segment)
             clip['source_sha256'] = sha256(source)
             segments.append(segment)

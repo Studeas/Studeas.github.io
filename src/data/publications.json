@@ -30,6 +30,20 @@
         }
     },
     {
+        "id": 5,
+        "title": "Dex-Eval: Evaluating Real-World Dexterous Manipulation Policies in Simulation",
+        "authors": "Qingzhou Lu, Chenghan Yang, Zhongru Zhang, Yanjiang Guo, Xinzhi Ma, Yucheng Hu, Jianke Zhang, Bing-ao Chen, Xiaokang Sun, Jianyu Chen",
+        "venue": "Under Double-Blind Review",
+        "year": "2026",
+        "image": "/publications/previews/dex-eval-realworld.jpg",
+        "paperLink": "https://openreview.net/pdf?id=BodnUvLpnI",
+        "preview": {
+            "src": "/publications/previews/dex-eval-realworld.mp4",
+            "poster": "/publications/previews/dex-eval-realworld.jpg",
+            "label": "Dex-Eval: real-world grasping, object selection, and water-pouring demonstrations at 10× speed"
+        }
+    },
+    {
         "id": 1,
         "title": "Attention-based HAPPO for Skill-Diverse Teams in Robot Soccer Games",
         "authors": "Hanzhong Zhong*, Xiaokang Sun*, Dongjie Zhu, Xiang Li",

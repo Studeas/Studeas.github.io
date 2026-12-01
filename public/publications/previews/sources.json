@@ -163,6 +163,86 @@
         }
       ],
       "poster_time_seconds": 0.5
+    },
+    {
+      "name": "dex-eval",
+      "verified_on": "2026-12-01",
+      "speed": 1,
+      "source_playback_speed": 10,
+      "selection": "Four real-world evaluation excerpts: grasping, selection among 3 objects, selection among 6 objects, and water pouring. Title, monitor and manual reset intervals are excluded. The supplied video already plays these demonstrations at 10x; no further acceleration is applied.",
+      "output": "dex-eval-realworld.mp4",
+      "encoding": {
+        "width": 640,
+        "height": 400,
+        "fps": 24,
+        "codec": "H.264",
+        "crf": 20,
+        "pixel_format": "yuv420p",
+        "audio": false,
+        "faststart": true
+      },
+      "poster_time_seconds": 0,
+      "clips": [
+        {
+          "file": "ICRA27_2491_dexeval.mp4",
+          "source": "Author-provided ICRA submission video",
+          "task": "grasping",
+          "start_seconds": 64.5,
+          "end_seconds": 67.5,
+          "crop": {
+            "x": 800,
+            "y": 220,
+            "width": 1056,
+            "height": 660
+          },
+          "source_sha256": "f4508094f0f98c51fbf82f2fd41a9da55514ab03620fcdb6bda092fa40973f23"
+        },
+        {
+          "file": "ICRA27_2491_dexeval.mp4",
+          "source": "Author-provided ICRA submission video",
+          "task": "selection_3",
+          "start_seconds": 70.2,
+          "end_seconds": 72.8,
+          "crop": {
+            "x": 800,
+            "y": 220,
+            "width": 1056,
+            "height": 660
+          },
+          "source_sha256": "f4508094f0f98c51fbf82f2fd41a9da55514ab03620fcdb6bda092fa40973f23"
+        },
+        {
+          "file": "ICRA27_2491_dexeval.mp4",
+          "source": "Author-provided ICRA submission video",
+          "task": "selection_6",
+          "start_seconds": 76.7,
+          "end_seconds": 79.5,
+          "crop": {
+            "x": 800,
+            "y": 220,
+            "width": 1056,
+            "height": 660
+          },
+          "source_sha256": "f4508094f0f98c51fbf82f2fd41a9da55514ab03620fcdb6bda092fa40973f23"
+        },
+        {
+          "file": "ICRA27_2491_dexeval.mp4",
+          "source": "Author-provided ICRA submission video",
+          "task": "water_pouring",
+          "start_seconds": 82.2,
+          "end_seconds": 84.9,
+          "crop": {
+            "x": 800,
+            "y": 220,
+            "width": 1056,
+            "height": 660
+          },
+          "source_sha256": "f4508094f0f98c51fbf82f2fd41a9da55514ab03620fcdb6bda092fa40973f23"
+        }
+      ],
+      "output_sha256": "1353860d717799ad8cd4f759acf186d38dd432b06bf02384bea52c4bb060ac60",
+      "duration_seconds": 11.083008,
+      "size_bytes": 1382406
     }
   ],
   "static_thumbnail": {
