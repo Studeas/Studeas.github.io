@@ -107,7 +107,10 @@ const HomeView = () => {
             {profile.enName} <span className="text-2xl font-normal text-stone-500 dark:text-stone-400 ml-2">{profile.name}</span>
           </h1>
           <p className="text-base text-stone-600 dark:text-stone-400 font-sans italic mb-6">
-            {profile.title} @ {profile.university}
+            <span className="block">
+              {profile.title} @ {profile.university} ({profile.startTerm})
+            </span>
+            <span className="block mt-1 text-sm not-italic">{profile.affiliation}</span>
           </p>
           
           <div className="prose prose-stone dark:prose-invert max-w-none text-left leading-relaxed text-stone-700 dark:text-stone-300 font-sans">
